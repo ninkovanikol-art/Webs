@@ -1,0 +1,5 @@
+# Dominio antiguo -> nuevo dominio (301 permanente, conserva la ruta)
+https://reformas-costa-blanca.com/*      https://nykprojects.com/:splat  301!
+https://www.reformas-costa-blanca.com/*  https://nykprojects.com/:splat  301!
+http://reformas-costa-blanca.com/*       https://nykprojects.com/:splat  301!
+http://www.reformas-costa-blanca.com/*   https://nykprojects.com/:splat  301!
